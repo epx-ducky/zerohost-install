@@ -54,7 +54,8 @@ Das installiert **ZeroHost.app** in *Programme* und startet die App. Oben in der
 das Dashboard öffnet sich im Browser. Beim ersten Start lädt ZeroHost einmalig das passende Modell (12–15 GB).
 
 Alternativ von Hand: `ZeroHost-macos-arm64.dmg` aus den [Releases](../../releases) laden, ZeroHost in *Programme*
-ziehen. Die App ist noch nicht von Apple notarisiert: beim ersten Start Rechtsklick → *Öffnen*.
+ziehen. Die App ist von Apple notarisiert und öffnet sich per Doppelklick ohne Warnung. Die SHA-256-Prüfsumme
+steht bei jedem Release (`ZeroHost-macos-arm64.dmg.sha256`).
 
 ## Linux (x86_64 oder aarch64; Ubuntu 20.04+, Debian 11+, RHEL 8+)
 
